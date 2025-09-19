@@ -1,0 +1,64 @@
+{
+    "appTitle": "تطبيق الأخبار",
+    "subTitle": "ُكل ماهو جديد",
+    "welcomeMessage": "مرحبًا بك في تطبيق الأخبار",
+
+
+    "loginButton": "تسجيل الدخول",
+    "signupButton": "إنشاء حساب",
+    "logoutButton": "تسجيل الخروج",
+    "emailHint": "البريد الإلكتروني",
+    "passwordHint": "كلمة المرور",
+    "dontHaveAccountMessage" : "ليس لديك حساب ؟ ",
+    "alreadyHaveAccountMessage" : "هل لديك حساب بالفعل ؟ ",
+    "signinNavigator":"تسجيل الدخول",
+    "signUpNavigator":"إنشاء حساب",
+    "weak-password" : "كلمة مرور ضعيفة",
+    "emailExist" : "هذا الحساب موجود مسبقاً",
+    "signUpSuccess": "تم إنشاء الحساب بنجاح",
+    "inputRequiredValidator" : "هذا الحقل مطلوب",
+    "passwordLength": "يجب أن يحتوي على ثمانية أحرف على الأقل",
+    "chekIsEmail" : "يجب أن يكون جيميل",
+    "signInSuccess" : "تم تسجيل الدخول بنجاح",
+    "userNotFound" : "المستخدم غير موجود",
+    "wrongPassword" : "كلمة المرور غير صحيحه",
+    
+    
+    "Language" : "لغة التطبيق",
+    "en" : "English",
+    "ar" : "العربية",
+    
+    
+    "theme" : "المظهر",
+    "light" : "فاتح",
+    "dark" : "داكن",
+
+    "HomeTitle": "الصفحة الرئيسية",
+    "settingsTitle": "الإعدادات",
+    "profileTitle": "الملف الشخصي",
+    "exitTitle": "خروج",
+    "logoutTitle" : "تسجيل الخروج",
+
+    "dialogTitle" : "تأكيد الخروج",
+    "dialogText" : "هل أنت متأكد من أنك تريد تسجيل الخروج ؟",
+    "dialogYes" : "نعم",
+    "dialogNo" : "لا",
+
+
+    "technologyCategory" : "التكنولوجيا",
+    "busniessCategory" : "أعمال",
+    "helthCategory" : "الصحه",
+    "sportsCategory" : "الرياضه",
+    "entertaimentCategory" : "الترفيه",
+    "scienceCategory" : "العلوم",
+    "generalCategory" : "عامة",
+
+    "articleDetails" : "تفاصيل الخبر",
+    "source" : "زيارة الموقع الرسمي",
+    "sourceTitle" : "مصدر الخبر",
+    "descriptionTitle" : "وصف الخبر",
+    "contentTitle" : "المحتوى",
+    "publishedAtTitle" : "تاريخ النشر",
+
+    "logout" : "تسجيل الخروج"
+}
